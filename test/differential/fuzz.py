@@ -1,4 +1,4 @@
-"""Random differential testing against zz's Zig libghostty-vt.
+"""Random differential testing against the Zig libghostty-vt.
 
     fuzz.py ZIG_PREFIX [--time SECS] [--seeds A:B] [--jobs N] [--out DIR] [--checked]
     fuzz.py ZIG_PREFIX --replay SEED|CASE [--chunk N]

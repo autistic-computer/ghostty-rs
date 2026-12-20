@@ -295,7 +295,7 @@ static void row(GhosttyRow r) {
   }
 }
 
-/* zz additions: packed row copies (with clip and trim) and screen clones. */
+/* API additions: packed row copies (with clip and trim) and screen clones. */
 static GhosttyRenderStateCell *cp_cells; static GhosttyStyle *cp_styles;
 static GhosttyRenderStateGrapheme *cp_graph; static uint8_t *cp_bytes;
 static size_t cp_cells_cap, cp_styles_cap, cp_graph_cap, cp_bytes_cap;

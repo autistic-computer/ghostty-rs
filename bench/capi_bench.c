@@ -1,7 +1,7 @@
-// Benchmarks zz's hot paths through the libghostty-vt C API.
+// Benchmarks a host's hot paths through the libghostty-vt C API.
 //
 // Build this file once against each engine (the Rust static library and
-// zz's Zig libghostty-vt) and compare them with bench/capi_compare.py.
+// the Zig libghostty-vt) and compare them with bench/capi_compare.py.
 // Inputs are generated here from fixed seeds, so both builds see the same
 // bytes. Each scenario prints one JSON line with the CPU time of each
 // timed repetition (and user-space instructions on Linux).
@@ -204,7 +204,7 @@ static void copy_reset(void) {
 }
 static uint64_t sink;
 
-// One zz frame: update the render state and copy each dirty row in one call.
+// One host frame: update the render state and copy each dirty row in one call.
 static void frame(GhosttyTerminal t, GhosttyRenderState rs, GhosttyRenderStateRowIterator ri,
                   GhosttyRenderStateRowCells ci, uint16_t cols) {
   OK(ghostty_render_state_update(rs, t));

@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# Differential check against zz's Zig libghostty-vt.
+# Differential check against the Zig libghostty-vt.
 #
 #   test/differential/run.sh ZIG_PREFIX
 #
-# ZIG_PREFIX is a `zig build -Demit-lib-vt=true --prefix` output from zz's
-# third_party/ghostty (it holds include/ and lib/libghostty-vt.a). The same
+# ZIG_PREFIX is a `zig build -Demit-lib-vt=true --prefix` output from the
+# Zig reference checkout (it holds include/ and lib/libghostty-vt.a). The same
 # compare.c is built against that library and against this crate's static
 # library, both run the cases from generate.py at several write-chunk sizes,
 # and every snapshot line must match. BUILD_ONLY=1 stops after building the

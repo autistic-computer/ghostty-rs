@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build bench/capi_bench.c against zz's Zig engine and this crate, then compare.
+# Build bench/capi_bench.c against the Zig engine and this crate, then compare.
 #
 #   bench/run.sh ZIG_PREFIX [capi_compare.py options]
 #

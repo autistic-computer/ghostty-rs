@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compare two builds of bench/capi_bench.c (zz's Zig engine and this crate).
+"""Compare two builds of bench/capi_bench.c (the Zig engine and this crate).
 
 Runs every scenario in both binaries, alternating which goes first, and
 prints the median CPU time (and user instructions on Linux) of each, with
